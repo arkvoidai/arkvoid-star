@@ -1,0 +1,6 @@
+{
+  "name": "Arkvoid",
+  "description": "Arkvoid is a persistent AI cultivation fantasy world, permanent-record character engine, and cross-device platform — currently in build.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
