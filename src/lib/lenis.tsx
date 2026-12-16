@@ -89,58 +89,75 @@ export const LenisProvider: React.FC<{ children: React.ReactNode }> = ({ childre
       return () => window.removeEventListener('scroll', onNativeScroll);
     }
 
-    const lenis = new Lenis({
-      duration: 1.08,
-      easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-      smoothWheel: true,
-      touchMultiplier: 1.2,
+    let cancelled = false;
+    let lenisCleanup: (() => void) | null = null;
+    let timeoutId = 0;
+
+    const rafId = requestAnimationFrame(() => {
+      timeoutId = window.setTimeout(() => {
+        if (cancelled) return;
+
+        const lenis = new Lenis({
+          duration: 1.08,
+          easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+          smoothWheel: true,
+          touchMultiplier: 1.2,
+        });
+
+        lenisRef.current = lenis;
+
+        const handleLenisScroll = ({ scroll }: { scroll: number }) => {
+          ScrollTrigger.update();
+          const delta = scroll - lastYRef.current;
+          let nextDir: 'up' | 'down' = lastDirRef.current;
+          if (delta > 3) nextDir = 'down';
+          else if (delta < -3) nextDir = 'up';
+          lastYRef.current = scroll;
+          lastDirRef.current = nextDir;
+
+          setScrollState((prev) => {
+            const condensed = scroll > 36;
+            const hidden = scroll > 180 && nextDir === 'down';
+            if (
+              Math.abs(prev.scrollY - scroll) < 1 &&
+              prev.direction === nextDir &&
+              prev.condensed === condensed &&
+              prev.hidden === hidden
+            ) {
+              return prev;
+            }
+            return {
+              scrollY: scroll,
+              direction: nextDir,
+              condensed,
+              hidden,
+            };
+          });
+        };
+
+        lenis.on('scroll', handleLenisScroll);
+
+        const tick = (time: number) => {
+          lenis.raf(time * 1000);
+        };
+
+        gsap.ticker.add(tick);
+        gsap.ticker.lagSmoothing(0);
+
+        lenisCleanup = () => {
+          gsap.ticker.remove(tick);
+          lenis.off('scroll', handleLenisScroll);
+          lenis.destroy();
+          lenisRef.current = null;
+        };
+      }, 0);
     });
 
-    lenisRef.current = lenis;
-
-    const handleLenisScroll = ({ scroll }: { scroll: number }) => {
-      ScrollTrigger.update();
-      const delta = scroll - lastYRef.current;
-      let nextDir: 'up' | 'down' = lastDirRef.current;
-      if (delta > 3) nextDir = 'down';
-      else if (delta < -3) nextDir = 'up';
-      lastYRef.current = scroll;
-      lastDirRef.current = nextDir;
-
-      setScrollState((prev) => {
-        const condensed = scroll > 36;
-        const hidden = scroll > 180 && nextDir === 'down';
-        if (
-          Math.abs(prev.scrollY - scroll) < 1 &&
-          prev.direction === nextDir &&
-          prev.condensed === condensed &&
-          prev.hidden === hidden
-        ) {
-          return prev;
-        }
-        return {
-          scrollY: scroll,
-          direction: nextDir,
-          condensed,
-          hidden,
-        };
-      });
-    };
-
-    lenis.on('scroll', handleLenisScroll);
-
-    const tick = (time: number) => {
-      lenis.raf(time * 1000);
-    };
-
-    gsap.ticker.add(tick);
-    gsap.ticker.lagSmoothing(0);
-
     return () => {
-      gsap.ticker.remove(tick);
-      lenis.off('scroll', handleLenisScroll);
-      lenis.destroy();
-      lenisRef.current = null;
+      cancelled = true;
+      cancelAnimationFrame(rafId);
+      window.clearTimeout(timeoutId);
+      lenisCleanup?.();
     };
   }, [reducedMotion]);
 

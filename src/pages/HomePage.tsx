@@ -1,5 +1,5 @@
 import React, { Suspense, lazy } from 'react';
-import { Helmet } from 'react-helmet-async';
+import { SeoHead } from '../components/seo/SeoHead';
 import { HeroPreloader } from '../sections/hero/HeroPreloader';
 import { HeroSection } from '../sections/hero/HeroSection';
 
@@ -68,13 +68,7 @@ const SectionFallback: React.FC = () => (
 export const HomePage: React.FC = () => {
   return (
     <>
-      <Helmet>
-        <title>Arkvoid — Enter a fantasy world that keeps living without you</title>
-        <meta
-          name="description"
-          content="Arkvoid is a cultivation world you can walk into: sects, immortals and spirit beasts, played by AI characters who remember what you did and live their own days while you are offline."
-        />
-      </Helmet>
+      <SeoHead path="/" />
 
       <HeroPreloader />
       <HeroSection />

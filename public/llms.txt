@@ -1,0 +1,33 @@
+# Arkvoid
+
+> A persistent AI cultivation (xianxia) fantasy world where AI characters remember what happened and keep living while you are away — plus the permanent-record engine and cross-device platform behind it.
+
+Status: **In build** (Season 0). Founded by Manish Talukdar, Arkvoid Inc.
+
+## Three Layers
+1. **The World** (`https://arkvoid.com/world`): A playable cultivation world across nine realms (six charted) and seven regions, populated by rule-checked AI characters with memory.
+2. **The Engine** (`https://arkvoid.com/engine`): A permanent event record ("if it is not in the record, it did not happen"), a deterministic Rule Gate referee that prevents character hallucinations from breaking world rules, and an Attention Budget dividing deep reasoning for active scenes from near-zero-cost routines for distant characters.
+3. **The Platform** (`https://arkvoid.com/platform`): Browser and phone first (in build). Existing headsets will be tested exploratorily (`EXPLORING`). Custom Arkvoid smart glasses are strictly a hardware design concept (`CONCEPT`), not a product.
+
+## Honest Limits
+- Everything not yet built is marked `IN BUILD`, `TARGET`, `EXPLORING`, or `CONCEPT`.
+- Research targets (`https://arkvoid.com/research`) — 95%+ factual memory accuracy, 40% lower slowest-case response time, 50% fewer model calls on repeat tasks, 70% lower background character cost — are engineering goals to test against strong baselines, not claimed results.
+- Roadmap windows (`https://arkvoid.com/roadmap`) count from October 2026 and open only on evidence, not dates.
+- No release date is set, no pricing is decided, and no money-linked item features are planned.
+
+## Key Pages
+- Home: https://arkvoid.com/
+- World: https://arkvoid.com/world
+- Engine: https://arkvoid.com/engine
+- Platform: https://arkvoid.com/platform
+- Research: https://arkvoid.com/research
+- Roadmap: https://arkvoid.com/roadmap
+- Invest: https://arkvoid.com/invest
+- FAQ: https://arkvoid.com/faq
+- Waitlist: https://arkvoid.com/waitlist
+- Full text: https://arkvoid.com/llms-full.txt
+
+## Contact
+- Email: heyarkvoid@gmail.com
+- X: https://x.com/ArkvoidAI
+- Founder: Manish Talukdar (Arkvoid Inc.)

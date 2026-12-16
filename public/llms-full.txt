@@ -1,0 +1,202 @@
+# Arkvoid — Complete Site Text
+
+Company: Arkvoid Inc.
+Founder: Manish Talukdar
+Domain: https://arkvoid.com
+Contact: heyarkvoid@gmail.com
+X: https://x.com/ArkvoidAI
+Status: In build (Season 0)
+
+---
+
+## 01 · Hero
+**Enter a fantasy world that keeps living without you.**
+
+Arkvoid is a cultivation world you can walk into: sects, immortals and spirit beasts, played by AI characters who remember what you did, live their own days while you're offline, and have moved on by the time you return. Think of a fantasy novel where the characters actually remember you, running 24 hours a day.
+
+- Browser + phone first
+- Spatial devices next
+- Solo-founded, co-builders welcome
+- 9 realms in the first world (6 charted)
+- 1 world record shared by every device
+- 3 layers: World, Engine, Device
+
+---
+
+## 02 · How Memory Works
+**A world that keeps living while you are gone.**
+
+1. **You act:** Make a promise, trade an artifact, choose a sect or walk away.
+2. **The world logs it:** Every real change writes to a permanent record of places, people and promises.
+3. **Time keeps moving:** While you are offline, the world advances day by day. Characters run simple daily routines at near-zero cost until something matters.
+4. **Characters remember:** Return days later and Seren cites what actually happened — never invented drift.
+
+---
+
+## 03 · What Arkvoid Is
+Three connected layers built under one architecture:
+1. **World** (`/world`) — Persistent cultivation fantasy world.
+2. **Engine** (`/engine`) — Living world engine: permanent event record, Rule Gate referee, and Attention Budget.
+3. **Platform** (`/platform`) — Browser and phone first, headsets explored later, conceptual smart glasses only as a design study.
+
+---
+
+## 04 · Seven Places We Are Building Toward (`/world`)
+1. **01 The Mist Valleys** — Rivers of cloud between mountains no one has finished climbing.
+2. **02 The Sect Courtyard** — Where the first world begins, and where the first people live.
+3. **03 The Hall of Records** — Quiet rooms where the world keeps what it has learned.
+4. **04 The Sky Realms** — Floating halls for those who have climbed high enough to leave the ground.
+5. **05 The War Above the Clouds** — When cultivators fight, the sky pays for it.
+6. **06 The Spirit Beasts** — Old creatures with their own memories, and their own terms.
+7. **07 The Open Cosmos** — At the highest realms, the world is no longer the limit.
+
+*(All place visuals are concept art, not final in-game footage.)*
+
+---
+
+## 05 · Nine Realms. Six Are Charted. (`/world`)
+1. **01 Origin Veil** — Where every path begins. The first breath of spirit, felt but not yet controlled.
+2. **02 Spirit Abyss** — The first descent inward. Spirit deepens, and so does the risk.
+3. **03 Astral Crucible** — The body is tested by starlight. Many climbers stop here.
+4. **04 Eternal Soul** — Life stretches past a single lifetime. Memory becomes power.
+5. **05 Law Dominion** — The rules of the world stop being obstacles and start being tools.
+6. **06 Void Sovereignty** — Mastery over emptiness itself. Few reach this edge.
+*(Three realms beyond the Void remain uncharted in Season 0.)*
+
+---
+
+## 06 · Characters With Memory (`/world`)
+- **Seren** (`Mist Valleys · Gatekeeper`) — Keeps track of spoken promises, gate repairs, and quiet debts.
+- **Ione** (`Hall of Records · Archivist`) — Cross-checks lineage claims against written events.
+- **Veyra** (`Astral Crucible · Challenger`) — Watches how climbers handle pressure without shortcuts.
+- **Mirel** (`Spirit Ridge · Beast Keeper`) — Remembers how creatures and mortals keep or break their word.
+
+---
+
+## 07 · Watch a Day Pass & Engine Simulation (`/engine`)
+**Three days. One promise kept.**
+Make a choice, leave, come back. This is how Arkvoid is designed to behave:
+- **Day 1, evening:** Seren notes the failing lock on the east gate. You choose to help, bring a replacement lock, or decline — writing `E-001` to the Memory Ledger.
+- **Day 2 & 3, while you are away:** Morning drill (`E-002`), merchant arrival (`E-003`), and Orin from the lower court repairing the gate lock (`E-004`) run as routine near-zero-cost events.
+- **Day 3, you return:** Seren replies specifically based on `E-001` and `E-004`, citing source IDs from the ledger.
+
+**Rule Gate:** Characters suggest, the world decides. If Seren proposes flying to the Sky Realms before reaching that realm, Rule `R-12` rejects the action and returns a valid counter-proposal.
+
+**Attention Budget (illustrative):** Characters near the player receive full model reasoning while distant characters run cheap deterministic routines.
+
+---
+
+## 08 · The Engine (`/engine`)
+**A world with a record, a referee and a budget.**
+1. **01 The Record** — Everything that happens is written to a permanent log: who owns what, where people are, what was promised. If it is not in the record, it did not happen.
+2. **02 The Referee** — Characters suggest actions; deterministic world rules decide what is permitted before state commits.
+3. **03 The Budget** — Full thinking focuses where you are; distant routines run at near-zero cost.
+
+---
+
+## 09 · Platform (`/platform`)
+**Software first. Hardware when it earns its place.**
+Arkvoid starts in a browser and on your phone. We will test headsets and glasses on devices that already exist. Our own glasses are a design concept, not a product.
+- **Browser** (`In build`) — Open a tab and step in. No download.
+- **Phone** (`In build`) — The same world in your pocket, built for touch.
+- **Headset** (`Exploring`) — Try one scene on a headset that already exists, and see if it adds anything real.
+- **Glasses** (`Concept`) — A lighter way to carry the world. Design concept only: no price, specs, or release date. Titanium frame, adaptive fit, and quiet display are design goals only.
+
+---
+
+## 10 · Research Targets (`/research`)
+**What we are setting out to prove.**
+*(These are targets, not results yet. Measured against strong baselines before claims are made.)*
+1. **01 Memory that holds (`TARGET`)** — 95%+ of remembered facts correct in controlled tests, and no invented events. Tested with fixed question sets, restarts, and deliberately conflicting memories.
+2. **02 Faster, cheaper repeat work (`TARGET`)** — 40% lower response time in the slowest cases, 50% fewer model calls on repeat tasks. Tested on the same tasks and world against a strong standard setup, with no increase in safety failures.
+3. **03 A quiet world is a cheap world (`TARGET`)** — 70% lower cost for background characters, with no extra contradictions players notice. Tested with 50 to 200 characters over 7 simulated days, watched by real players.
+4. **04 One world, any screen (`TARGET`)** — One record of truth across every device we support. Same action from different devices produces the same result.
+
+Success criteria: People come back on their own. The savings hold up against strong alternatives. Independent builders succeed without our hands-on help.
+*"We would rather show a small result that is true than a big claim that is not."*
+
+---
+
+## 11 · Roadmap (`/roadmap`)
+**Each step opens only when the last one is proven.**
+*(Windows count from October 2026. Plans, not promises; evidence-gated.)*
+- **Oct 2026 to Jan 2027 (`IN BUILD · Building now`)**: One sect, five characters, the Record and Rule Gate working.
+- **Jan to Apr 2027 (`TARGET`)**: Memory and cost tests against strong baselines.
+- **Apr to Jul 2027 (`TARGET`)**: Private browser and phone alpha for the waitlist.
+- **Jul to Oct 2027 (`TARGET`)**: Engine write-up and first outside builder trial.
+- **Late 2027 (`EXPLORING`)**: One scene tested on an existing headset.
+
+---
+
+## 12 · Why Now (`/invest#why-now`)
+**The pieces are arriving.**
+Games are huge, new devices are growing, and AI can now act inside 3D worlds. What is still missing is a world that stays true over days and weeks. That is the part we are building.
+- **$201.6B**: Global games revenue in 2025 (Newzoo).
+- **35.3%**: Year-over-year growth in combined headset and smart-glasses shipments, Q2 2026 (IDC).
+- **3D**: AI agents can follow instructions and act in virtual 3D worlds, and new models can generate them (Google DeepMind SIMA 2, Genie 3, World Labs Marble).
+*(These figures are context, not the size of our own market.)*
+
+---
+
+## 13 · Invest (`/invest`)
+**We are building the proof first.**
+Preparing a small first round to build the world and test it with real people.
+- **Retention**: Players come back on their own and remember specific things that happened.
+- **Efficiency**: Our savings hold up against strong alternatives.
+- **Distribution**: Independent builders succeed without our hands-on help.
+
+**Planned Round Allocation:**
+- Engineering and AI research: 38%
+- 3D and headset work: 15%
+- Operations: 13%
+- Reserve: 10%
+- Cloud and model costs: 8%
+- Design and user research: 6%
+- Test devices: 5%
+- Safety, security and legal: 5%
+*(A small team, a small world, and clear tests. No custom hardware. No new foundation model. No global rendering network.)*
+
+**Risks in plain words:**
+- People may not return after the novelty fades.
+- Running the world may cost more as it grows.
+- Others may prefer to build their own.
+- Rules around online games and digital items vary and change, so we take legal advice before any money-linked feature.
+*(Round size and terms are shared in conversation via heyarkvoid@gmail.com.)*
+
+---
+
+## 14 · Founder (`/invest#founder`)
+**Built by one person, open to more.**
+Manish Talukdar — Founder, Arkvoid Inc.
+*"I grew up inside stories about people climbing toward something bigger than themselves. I wanted to walk into those worlds and be remembered by them. Arkvoid is how I am trying to build one, slowly, in the open, with proof at each step."*
+
+---
+
+## 15 · Build With Us (`/invest#build-with-us`)
+**Looking for co-builders.**
+- Real-time graphics engineer (WebGL / Unity)
+- AI agent-systems engineer
+- Narrative and world designer
+- Community and growth lead
+*"Solo-founded today. The right people can be co-founders."*
+
+---
+
+## 16 · FAQ (`/faq`)
+- **What is Arkvoid?** — A persistent fantasy world where AI characters remember you and keep living while you are away, plus the engine and platform behind it. Built by Arkvoid Inc.
+- **Is it a game?** — Yes, first a playable cultivation world. It is also the base of an engine and platform.
+- **What is cultivation?** — A fantasy genre where people train body and spirit to climb through realms of power.
+- **When can I play?** — There is no release date. The waitlist gets early access first and we publish progress as we build.
+- **Do I need a headset or glasses?** — No. Browser and phone come first.
+- **Will it be free?** — Pricing is not decided. We will say before launch.
+- **Can I buy or sell things for real money?** — No money-linked features are planned. We take legal advice before considering any.
+- **How do the AI characters work?** — They speak from a permanent record of events, and the world checks their actions against rules.
+- **Are you raising money?** — Yes, a small first round. See the Invest section.
+- **Can I build with you?** — Yes. We are looking for co-builders.
+- **What do you do with my email?** — We use it only for waitlist and progress updates, and you can unsubscribe at any time.
+
+---
+
+## 17 · Waitlist (`/waitlist`) & Legal Disclosures (`/privacy`, `/terms`, `/notices`)
+Join at https://arkvoid.com/waitlist as Player, Builder, Researcher, Investor, or Co-founder.
+Disclaimer: Nothing on this site is an offer to sell, or a request to buy, any security. Roadmap, targets and concept art describe plans and ideas, not guarantees.

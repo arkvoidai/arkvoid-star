@@ -1,6 +1,8 @@
 import React from 'react';
-import { Helmet } from 'react-helmet-async';
+import { useLocation } from 'react-router-dom';
 import { Chip, SectionHeader } from '../primitives';
+import { ROUTE_META } from '../seo/routeMeta';
+import { SeoHead } from '../seo/SeoHead';
 
 export interface PageIntroProps {
   title: string;
@@ -25,12 +27,19 @@ export const PageIntro: React.FC<PageIntroProps> = ({
   summary,
   statusLabel = 'IN BUILD',
 }) => {
+  const location = useLocation();
+  const normalizedPath =
+    location.pathname === '/' ? '/' : location.pathname.replace(/\/+$/, '');
+  const matchedMeta = ROUTE_META[normalizedPath];
+
   return (
     <>
-      <Helmet>
-        <title>{title} — Arkvoid</title>
-        <meta name="description" content={metaDescription} />
-      </Helmet>
+      <SeoHead
+        path={matchedMeta ? matchedMeta.path : normalizedPath}
+        title={matchedMeta ? matchedMeta.title : `${title} — Arkvoid`}
+        description={matchedMeta ? matchedMeta.description : metaDescription}
+        noindex={!matchedMeta}
+      />
 
       <section className="ark-container pt-8 pb-12 md:pt-14 md:pb-16">
         <div className="mb-6">
